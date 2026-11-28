@@ -1,0 +1,20 @@
+/*
+Description: Responsive styles for The Promise of Fusion
+Date: 11/20/2026
+Author: Brian Havinga
+*/
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    main{
+        width: 95%;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+    }
+}
