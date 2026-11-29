@@ -87,6 +87,11 @@ main img {
     border-radius: 8px;
 }
 
+main video {
+    max-width: 100%;
+    height: auto;
+}
+
 main figure {
     margin: 0;
     text-align: center;

@@ -14,6 +14,11 @@ Author: Brian Havinga
         width: 95%;
     }
 
+    main video {
+        max-width: 100%;
+        height: auto;
+    }
+
     .intro-grid {
         grid-template-columns: 1fr;
     }
