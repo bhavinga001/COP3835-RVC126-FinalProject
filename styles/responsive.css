@@ -22,4 +22,8 @@ Author: Brian Havinga
     .intro-grid {
         grid-template-columns: 1fr;
     }
+
+    .table-container {
+        overflow-x: auto;
+    }
 }
