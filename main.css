@@ -1,0 +1,121 @@
+/*
+Description: Main stylesheet for The Promise of Fusion
+Date: 11/20/2026
+Author: Brian Havinga
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #0b1120;
+    color: #F1F5F9;
+}
+
+header {
+    padding: 1rem;
+    background-color: #162238;
+    color: #22D3EE;
+}
+
+header h1{
+    text-align: center;
+}
+
+nav {
+    background-color: #22334d;
+    padding: 0.75rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color:#F1F5F9 ;
+}
+
+nav a.current {
+    color: #22D3EE;
+    font-weight: bold;
+    border-bottom: 2px solid #22D3EE;
+    padding-bottom: 0.25rem;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+    color: #22D3EE;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 2rem auto;
+}
+
+main section {
+    margin-bottom: 2rem;
+}
+
+main h2 {
+    color: #22D3EE;
+}
+
+main h3 {
+    color: #b0becf;
+}
+
+main a {
+    color: #22D3EE;
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+main figure {
+    margin: 0;
+    text-align: center;
+}
+
+main figure img {
+    display: block;
+    margin: 0 auto;
+}
+
+main figcaption {
+    text-align: center;
+    color: #b0becf;
+    font-size: 0.85rem;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    background-color:#162238;
+}
+
+footer a {
+    color: #22D3EE;
+}
