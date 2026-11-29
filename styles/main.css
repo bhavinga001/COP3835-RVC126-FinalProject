@@ -89,6 +89,12 @@ main img {
 
 main figure {
     margin: 0;
+    text-align: center;
+}
+
+main figure img {
+    display: block;
+    margin: 0 auto;
 }
 
 main figcaption {
