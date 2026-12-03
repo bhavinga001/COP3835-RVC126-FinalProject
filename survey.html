@@ -29,6 +29,67 @@
     </header>
 
     <main>
+        <section>
+            <h2>Visitor Survey</h2>
+            <p>
+                Thank you for visiting The Promise of Fusion.
+                This survey is intended to evaluate how 
+                effectively the website explains nuclear 
+                fusion to a general audience.
+            </p>
+            <p>
+                This form is for demonstration purposes.
+                Responses are not currently being collected or stored.
+            </p>
+        </section>
+        <section>
+            <form>
+                <fieldset>
+                    <legend>
+                        1. Do you know why fusion power is being researched?
+                    </legend>
+                    <div>
+                        <input type="radio" id="reason_yes"
+                                name="reason" value="yes">
+                        <label for="reason_yes">Yes</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="reason_no"
+                                name="reason" value="no">
+                        <label for="reason_no">No</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        2. Can you identify at least one potential benefit and one 
+                        significant challenge to fusion power?
+                    </legend>
+                    <label for="understanding">
+                        Your response:
+                    </label>
+                    <textarea id="understanding" name="understanding"
+                                rows="5" placeholder="Enter your response here.">
+                    </textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        3. Did this website present the information clearly 
+                        enough for someone without a scientific background?
+                    </legend>
+                    <div>
+                        <input type="radio" id="clarity_yes"
+                                name="clarity" value="yes">
+                        <label for="clarity_yes">Yes</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="clarity_no"
+                                name="clarity" value="no">
+                        <label for="clarity_no">No</label>
+                    </div>
+                </fieldset>
+                <button type="reset">Clear Answers</button>
+            </form>
+        </section>
 
     </main>
 
