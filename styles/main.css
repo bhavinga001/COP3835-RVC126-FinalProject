@@ -1,6 +1,6 @@
 /*
 Description: Main stylesheet for The Promise of Fusion
-Date: 11/29/2026
+Date: 12/2/2026
 Author: Brian Havinga
 */
 
@@ -262,7 +262,7 @@ form button:hover {
 }
 
 #checkbox-toggle:checked ~ .menu-btn::after {
-    content: "\2716"
+    content: "\2716";
 }
 
 #checkbox-toggle:focus-visible + .menu-btn {
