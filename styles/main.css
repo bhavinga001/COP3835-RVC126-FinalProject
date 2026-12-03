@@ -239,3 +239,52 @@ form button {
 form button:hover {
     background-color: #67e8f9;
 }
+
+/* Mobile Nav controls */
+
+#checkbox-toggle {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.menu-btn {
+    display: block;
+    padding: 0.25em 1em;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.menu-btn::after {
+    content: "\2630";
+}
+
+#checkbox-toggle:checked ~ .menu-btn::after {
+    content: "\2716"
+}
+
+#checkbox-toggle:focus-visible + .menu-btn {
+    outline: 2px solid #22D3EE;
+}
+
+nav ul.menu {
+    display: none;
+}
+
+#checkbox-toggle:checked ~ ul.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
