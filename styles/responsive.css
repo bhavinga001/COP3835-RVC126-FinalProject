@@ -27,3 +27,20 @@ Author: Brian Havinga
         overflow-x: auto;
     }
 }
+
+/* Navigation adaptive */
+
+@media only screen and (min-width: 800px) {
+    .menu {
+        display: flex;
+        justify-content: center;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    #checkbox-toggle:checked ~ .menu {
+        display: flex;
+    }
+}
